@@ -1,0 +1,8 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Object_amunition","order":3,"path":"objects/Object_amunition/Object_amunition.yy",},
+    {"name":"Object_bigdude","order":1,"path":"objects/Object_bigdude/Object_bigdude.yy",},
+    {"name":"object_smalldude","order":2,"path":"objects/object_smalldude/object_smalldude.yy",},
+  ],
+}
